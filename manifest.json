@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Contador de Questões",
   "version": "2.0.0",
-  "description": "Janelinha flutuante sobre as páginas para contar questões acertadas e erradas do dia.",
+  "description": "Janela flutuante sobre as páginas para contar questões acertadas e erradas do dia.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
