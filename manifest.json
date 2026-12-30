@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Contador de Questões",
+  "version": "2.0.0",
+  "description": "Janelinha flutuante sobre as páginas para contar questões acertadas e erradas do dia.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Mostrar / ocultar o contador de questões"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["widget.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
