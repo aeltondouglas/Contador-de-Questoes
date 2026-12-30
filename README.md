@@ -1,12 +1,12 @@
 # Contador de Questões
 
-Janelinha flutuante que fica por cima das páginas e conta as questões que você acerta e erra no dia.
+Janela flutuante que sobrepõe as páginas de questionários e conta as questões que você acerta e erra no dia. Excelente para concurseiros e estudantes de vestibular!
 
 ## Recursos
 
-- **Janelinha sobre a página**: aparece no canto superior direito de qualquer site, isolada do CSS da página (Shadow DOM).
-- **Arrastável**: segure a barra de título e leve a janelinha para qualquer posição dentro do navegador. A posição é lembrada.
-- **Só fecha pelo ×**: clicar na página não fecha a janelinha.
+- **Janela sobre a página**: aparece no canto superior direito de qualquer site, isolada do CSS da página (Shadow DOM).
+- **Arrastável**: segure a barra de título e leve a janela para qualquer posição dentro do navegador. A posição é lembrada.
+- **Só fecha pelo ×**: clicar na página não fecha a janela.
 - **Acerto (+)** e **Erro (−)** lado a lado, cada um somando uma questão.
 - **Total de questões de hoje**, com acertos, erros e porcentagem de acerto.
 - **Correção**: apaga o último registro de hoje. Pode ser usada várias vezes, uma por vez, até apagar tudo do dia.
@@ -30,15 +30,15 @@ Se já tinha uma versão anterior carregada, remova-a antes. Depois de editar os
 | Registrar questão acertada | Clique em **+ Acerto** |
 | Registrar questão errada | Clique em **− Erro** |
 | Desfazer o último registro de hoje | Clique em **Correção** (repita para desfazer mais) |
-| Mover a janelinha | Arraste pela barra de título |
-| Fechar a janelinha | Clique em **×** |
+| Mover a janela | Arraste pela barra de título |
+| Fechar a janela | Clique em **×** |
 | Mostrar de novo | Clique no ícone da extensão na barra do Chrome |
 
 ## Estrutura dos arquivos
 
 - `manifest.json`: configuração da extensão (Manifest V3). Declara as permissões `storage`, `activeTab` e `scripting`, e carrega `widget.js` em todas as páginas.
-- `background.js`: service worker. Trata o clique no ícone da barra e mostra ou oculta a janelinha. Quando ela é mostrada, injeta `widget.js` na aba atual, para funcionar também em abas abertas antes da instalação.
-- `widget.js`: a janelinha. Contém o CSS embutido, a lógica de contagem, a correção, o arraste e a sincronização entre abas.
+- `background.js`: service worker. Trata o clique no ícone da barra e mostra ou oculta a janela. Quando ela é mostrada, injeta `widget.js` na aba atual, para funcionar também em abas abertas antes da instalação.
+- `widget.js`: a janela. Contém o CSS embutido, a lógica de contagem, a correção, o arraste e a sincronização entre abas.
 - `icons/`: ícones 16, 32, 48 e 128 px.
 
 ## Dados
@@ -51,5 +51,5 @@ Se já tinha uma versão anterior carregada, remova-a antes. Depois de editar os
 
 - Não há confirmação antes de apagar com a Correção.
 - Duas abas gravando ao mesmo tempo, em um intervalo de milissegundos, podem perder um registro. Na prática, isso é raro.
-- Em páginas internas do Chrome (`chrome://…`) e na Chrome Web Store a janelinha não aparece, porque o Chrome não permite extensões nelas.
-- Testada no Chromium com um simulado em HTML local. Em sites reais, verifique se a janelinha não cobre algum elemento importante.
+- Em páginas internas do Chrome (`chrome://…`) e na Chrome Web Store a janela não aparece, porque o Chrome não permite extensões nelas.
+- Testada no Chromium com um simulado em HTML local. Em sites reais, verifique se a janela não cobre algum elemento importante.
