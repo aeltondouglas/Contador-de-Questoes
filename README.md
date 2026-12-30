@@ -52,4 +52,3 @@ Se já tinha uma versão anterior carregada, remova-a antes. Depois de editar os
 - Não há confirmação antes de apagar com a Correção.
 - Duas abas gravando ao mesmo tempo, em um intervalo de milissegundos, podem perder um registro. Na prática, isso é raro.
 - Em páginas internas do Chrome (`chrome://…`) e na Chrome Web Store a janela não aparece, porque o Chrome não permite extensões nelas.
-- Testada no Chromium com um simulado em HTML local. Em sites reais, verifique se a janela não cobre algum elemento importante.
